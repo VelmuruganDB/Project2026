@@ -1,0 +1,34 @@
+<?xml version="1.0"?>
+<testsuite name="Cucumber" time="5.554" tests="4" skipped="0" failures="1" errors="0" timestamp="2026-06-05T12:42:40.933Z">
+  <testcase classname="Validate Adactin Hotel Login Functionality" name="Verify login with valid credentials - #1.1" time="4.138">
+    <system-out><![CDATA[Given User is on login page.................................................passed
+When User enters "Velmurugan0" and "8X9KZS" and click on login button.......passed
+Then User verify search hotel page is displayed.............................passed]]></system-out>
+  </testcase>
+  <testcase classname="Validate Adactin Hotel Login Functionality" name="Verify login with empty username" time="3.809">
+    <system-out><![CDATA[Given User is on login page.................................................passed
+When User enters password and click on login button.........................passed
+Then User verify username error message "Enter Username" is displayed.......passed]]></system-out>
+  </testcase>
+  <testcase classname="Validate Adactin Hotel Login Functionality" name="Verify login with empty password" time="4.509">
+    <failure type="ReferenceError" message="expectedMsg is not defined"><![CDATA[ReferenceError: expectedMsg is not defined
+    at World.<anonymous> (file:///C:/OneDrive/Desktop/PlaywrightBase/stepdefinitions/AdactinLoginStep.js:50:48)
+    at Object.run (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\user_code_runner.js:24:27)
+    at C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:64:114
+    at AsyncLocalStorage.run (node:internal/async_local_storage/async_context_frame:63:14)
+    at runInTestCaseScope (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\scope\test_case_scope.js:9:26)
+    at Object.run (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\step_runner.js:64:63)
+    at async TestCaseRunner.invokeStep (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:127:16)
+    at async TestCaseRunner.runStep (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:299:26)
+    at async C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:212:44
+    at async TestCaseRunner.aroundTestStep (C:\OneDrive\Desktop\PlaywrightBase\node_modules\@cucumber\cucumber\lib\runtime\test_case_runner.js:152:32)]]></failure>
+    <system-out><![CDATA[Given User is on login page.................................................passed
+When User enters username and click on login button.........................passed
+Then User verify password error message "Enter Password" is displayed.......failed]]></system-out>
+  </testcase>
+  <testcase classname="Validate Adactin Hotel Login Functionality" name="Verify login with empty fields" time="4.52">
+    <system-out><![CDATA[Given User is on login page.................................................passed
+When User click the login button............................................passed
+Then User verify username error message "Enter Username" is displayed.......passed]]></system-out>
+  </testcase>
+</testsuite>

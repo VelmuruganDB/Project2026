@@ -1,0 +1,19 @@
+{
+    "default": {
+        "paths": [
+            "features/*.feature"
+        ],
+        "require": [
+            "hooks/*.js",
+            "stepdefinitions/*.js"
+        ],
+        "dryRun":false,
+        "format":[
+            "html:reports/cucumber-report.html",
+            "json:reports/cucumber-report.json",
+            "junit:reports/cucumber-report.xml"
+        ],
+        "parallel":4
+       
+    }
+}
